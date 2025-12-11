@@ -17,6 +17,9 @@ class Usuario:
 	def get_nome(self):
 		return self.__nome
 	
+	def get_cpf(self):
+		return self.__cpf
+	
 	def set_contas(self, contas):
 		self.__contas = contas
 

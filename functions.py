@@ -37,7 +37,7 @@ def extrato(conta: object) -> None:
 
 def buscar_usuario(cpf: str, usuarios: list) -> object | None:
 	for usuario in usuarios:
-		if usuario.cpf == cpf:
+		if usuario.get_cpf() == cpf:
 			return usuario
 	return None
 

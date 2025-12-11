@@ -1,8 +1,9 @@
 import functions as f
 
 
-
 menu = """
+
+Por favor, selecione a operação desejada:
 
 [d] Depositar
 [s] Sacar
@@ -30,5 +31,11 @@ _operacao = {
 	"e": f.extrato
 }
 
+
+
 banco_contas = []
 usuarios = []
+
+# Usuário e conta para testes:
+user1 = f.criar_usuario("Lilian Silva", "88877733300", "01/01/1990", usuarios)
+conta1 = f.criar_conta(user1, banco_contas)
